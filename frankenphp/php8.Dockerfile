@@ -14,7 +14,7 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     && rm -rf /var/lib/apt/lists/*
 
 # We are using WordPress a lot so make sure to add wp-cli
-ADD --chmod=0755 https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar /usr/local/bin/wp
+ADD --chmod=0755 https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar /usr/local/bin/wp
 
 # Unprivileged and without capabilities using default www-data user in Debian
 RUN setcap -r /usr/local/bin/frankenphp; \
