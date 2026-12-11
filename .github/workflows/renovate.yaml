@@ -40,6 +40,12 @@ on:
         description: A JSON encoded list (e.g. ["a", "b"]) of dependencies to release via renovate dependency name (or regex /.*/)
         type: string
 
+    secrets:
+      OMNIASOFT_RENOVATE_GITHUB_PAT:
+        required: true
+      OMNIASOFT_RENOVATE_DOCKER_TOKEN:
+        required: false
+
   # Whenever we change this file in our main branch
   push:
     branches:
