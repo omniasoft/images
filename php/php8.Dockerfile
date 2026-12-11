@@ -16,4 +16,4 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     ; fi \
     && rm -rf /var/lib/apt/lists/*
 
-ADD --chmod=0755 https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar /usr/local/bin/wp
+ADD --chmod=0755 https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar /usr/local/bin/wp
